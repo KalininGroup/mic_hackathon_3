@@ -89,7 +89,7 @@ published: true
   <h2>Virtual SEM Simulator by Diogo Aguiam and Joana D. Santos, International Iberian Nanotechnology Laboratory.</h2>
   <p>
     The
-    <a href="https://virtual-sem.bracara-photonics.com/"
+    <a href="https://virtual-sem-hackathon.bracara-photonics.com/"
        target="_blank" rel="noopener noreferrer" style="color:#3366cc; text-decoration:none;">
        Virtual SEM Simulator
     </a>
