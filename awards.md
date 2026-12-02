@@ -88,6 +88,24 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
        TBA
       </td>
     </tr> -->
+    <!-- Quantum Design -->
+    <tr>
+      <td rowspan="2" style="text-align:center; vertical-align:middle;">
+        <a href="https://qdusa.com/" target="_blank" rel="noopener">
+          <img src="{{ '/assets/QD.svg' | relative_url }}" alt="Quantum Design" style="max-height:55px;">
+        </a>
+      </td>
+      <td>$7,000</td>
+      <td>
+       <strong>Quantum Design Award</strong> (Overall Winner)
+      </td>
+    </tr>
+    <tr>
+      <td>$3,000</td>
+        <td>
+        TBA
+        </td>
+    </tr>
     <!-- Covalent Metrology -->
     <tr>
       <td rowspan="1" style="text-align:center; vertical-align:middle;">
@@ -134,18 +152,6 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
       <td>$3,000</td>
       <td>
        <strong>Park Innovation Award</strong>
-      </td>
-    </tr>
-    <!-- Quantum Design -->
-    <tr>
-      <td rowspan="1" style="text-align:center; vertical-align:middle;">
-        <a href="https://qdusa.com/" target="_blank" rel="noopener">
-          <img src="{{ '/assets/QD.svg' | relative_url }}" alt="Quantum Design" style="max-height:55px;">
-        </a>
-      </td>
-      <td>TBA</td>
-      <td>
-       TBA
       </td>
     </tr>
     <!-- Oxford Instruments - Asylum Research -->

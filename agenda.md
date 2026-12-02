@@ -53,26 +53,26 @@ nav_exclude: false
       <em>Topic:</em> Machine Learning in Electron Microscopy: Old and New
     </li>
     <li>
-      <span class="agenda-time">9:20–9:45 AM EST</span>
+      <span class="agenda-time">9:20–9:50 AM EST</span>
       <strong>Sponsor Talks:</strong>
-        <span class="sponsor-pill">Kamyar Barakati – MSA Student Counci</span>
-      <!-- <div class="sponsors">
-        <span class="sponsor-pill">John Phipps – Institute for Advanced Materials & Manufacturing, UTK</span>
+      <div class="sponsors">
         <span class="sponsor-pill">Craig Hunter – Covalent</span>
-      </div> -->
+        <span class="sponsor-pill">Kamyar Barakati – MSA Student Counci</span>
+       <!-- <span class="sponsor-pill">John Phipps – Institute for Advanced Materials & Manufacturing, UTK</span> -->
+      </div>
     </li>
     <li>
-      <span class="agenda-time">9:45–10:05 AM EST</span>
+      <span class="agenda-time">9:50–10:10 AM EST</span>
       <strong>Speaker:</strong> <!-- Rama K. Vasudevan (Oak Ridge National Laboratory)--> TBA<br>
       <em>Topic:</em> <!-- Open ecosystems for microscopy: software and experiments in the age of agentic AI --> TBA
     </li>
     <li>
-      <span class="agenda-time">10:05–10:25 AM EST</span>
+      <span class="agenda-time">10:10–10:30 AM EST</span>
       <strong>Speaker:</strong> Sergei V. Kalinin (University of Tennessee, Knoxville)<br>
       <em>Topic:</em> Microscopy for Materials Discovery and Hackathon Plan
     </li>
     <li>
-      <span class="agenda-time">10:25–11:00 AM EST</span>
+      <span class="agenda-time">10:30–11:00 AM EST</span>
       Short Break & Last-Minute Team Formation
     </li>
     <li>

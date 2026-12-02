@@ -233,6 +233,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <label><input type="checkbox" name="entry.1753222212" value="University of Aveiro - Aveiro, Portugal"> University of Aveiro - Aveiro, Portugal</label>
         <label><input type="checkbox" name="entry.1753222212" value="University of California Merced"> University of California Merced</label>
         <label><input type="checkbox" name="entry.1753222212" value="University of Central Florida"> University of Central Florida</label>
+        <label><input type="checkbox" name="entry.1753222212" value="University of Cincinnati"> University of Cincinnati</label>
         <label><input type="checkbox" name="entry.1753222212" value="University of Colorado Boulder"> University of Colorado Boulder</label>
         <label><input type="checkbox" name="entry.1753222212" value="University of Connecticut"> University of Connecticut</label>
         <label><input type="checkbox" name="entry.1753222212" value="University of Florida"> University of Florida</label>
@@ -406,6 +407,7 @@ document.addEventListener("DOMContentLoaded", function () {
     'Indian Institute of Technology Hyderabad - Hyderabad, India',
     'Thermo Fisher Scientific - Eindhoven, Neitherlands',
     'BioSense Institute - Novi Sad, Serbia',
+    'University of Cincinnati',
   ];
 
   boxes.forEach(box => {

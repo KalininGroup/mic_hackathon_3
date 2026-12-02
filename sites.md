@@ -169,6 +169,7 @@ published: true
     { id:"site-iith", name:"Indian Institute of Technology Hyderabad", city:"Hyderabad, India", lat:17.594687, lon:78.123063 },
     { id:"site-tfs", name:"Thermo Fisher Scientific – Eindhoven", city:"Eindhoven, Netherlands", lat:51.469218, lon:5.421370 },
     { id:"site-biosense", name:"BioSense Institute", city:"Novi Sad, Serbia", lat:45.244937, lon:19.854312 },
+    { id:"site-ucinci", name:"University of Cincinnati", city:"Cincinnati, OH, USA", lat:39.1311, lon:-84.5160},
   ]
 
   const map = L.map('worldmap', { scrollWheelZoom: false });
@@ -636,6 +637,20 @@ published: true
       <div class="site-actions">
         <a href="https://maps.google.com/?q=University%20of%20Central%20Florida" target="_blank" rel="noopener">Map</a>
         <a href="{{ '/registration/' | relative_url }}?site=University%20of%20Central%20Florida" class="btn-primary">Register</a>
+      </div>
+    </div>
+    <!-- University of Cincinnati -->
+    <div class="site-card" id="site-ucinci">
+      <span class="badge">Ohio, USA</span>
+      <h3>University of Cincinnati</h3>
+      <img class="site-logo" src="{{ '/assets/UCinci.png' | relative_url }}" alt="University of Cincinnati logo" style="max-height:64px;">
+      <div class="site-meta">
+        Cincinnati, OH • Building/Room: <em>TBD</em><br>
+        Contact: <em>TBD</em>
+      </div>
+      <div class="site-actions">
+        <a href="https://maps.google.com/?q=University%20of%20Cincinnati" target="_blank" rel="noopener">Map</a>
+        <a href="{{ '/registration/' | relative_url }}?site=University%20of%20Cincinnati" class="btn-primary">Register</a>
       </div>
     </div>
     <!-- University of Colorado Boulder -->
@@ -1284,9 +1299,9 @@ published: true
       <h3>University of Leeds</h3>
       <img class="site-logo" src="{{ '/assets/leeds.svg' | relative_url }}" alt="Leeds University logo" style="max-height:64px;">
       <div class="site-meta">
-        Leeds, United Kingdom • Building/Room: <em>TBA</em><br>
-        Contact: <em>TBA</em>
-        <!--<br><a href="mailto:EMAIL">EMAIL</a> -->
+        Leeds, United Kingdom • Building/Room: Sir William Henry Bragg Building, Meeting room 1.49<br>
+        Contact: George Heath
+        <br><a href="mailto:g.r.heath@leeds.ac.uk">g.r.heath@leeds.ac.uk</a>
       </div>
       <div class="site-actions">
         <a href="https://maps.google.com/?q=University%20of%20Leeds" target="_blank" rel="noopener">Map</a>

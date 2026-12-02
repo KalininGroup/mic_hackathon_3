@@ -170,6 +170,7 @@ menu_icon: house-door
     <div>University of Arizona</div>
     <div>University of California Merced</div>
     <div>University of Central Florida</div>
+    <div>University of Cincinnati</div>
     <div>University of Colorado Boulder</div>
     <div>University of Connecticut</div>
     <div>University of Florida</div>
