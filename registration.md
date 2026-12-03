@@ -357,7 +357,7 @@ document.addEventListener("DOMContentLoaded", function () {
     'Chalmers University of Technology - Gothenburg, Sweden',
     'Pennsylvania State University',
     'Columbia University',
-    'Swiss Federal Technology Institute of Lausanne (EPFL) - Lausanne, Switzerland',
+    // 'Swiss Federal Technology Institute of Lausanne (EPFL) - Lausanne, Switzerland',
     'Argonne National Laboratory',
     'Northwestern University',
     'Texas A&M University',

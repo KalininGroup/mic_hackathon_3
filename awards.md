@@ -166,6 +166,18 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
         <strong>Best AFM/SPM Project</strong>
       </td>
     </tr>
+    <!-- Valency -->
+    <tr>
+      <td rowspan="1" style="text-align:center; vertical-align:middle;">
+        <a href="https://www.valency.io/" target="_blank" rel="noopener">
+          <img src="{{ '/assets/valency.svg' | relative_url }}" alt="Valency" style="max-height:55px;">
+        </a>
+      </td>
+      <td>$1,500</td>
+      <td>
+       TBA
+      </td>
+    </tr>
     <!-- Zurich Instruments -->
     <tr>
       <td rowspan="1" style="text-align:center; vertical-align:middle;">
@@ -202,6 +214,18 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
         <strong>DECTRIS Microscopy Hackathon Award</strong>
       </td>
     </tr>
+    <!-- Theia Scientific -->
+    <tr>
+      <td style="text-align:center; vertical-align:middle;">
+        <a href="https://theiascientific.com" target="_blank" rel="noopener">
+          <img src="{{ '/assets/TheiaScientific.png' | relative_url }}" alt="Theia Scientific" style="max-height:75px;">
+        </a>
+      </td>
+      <td>$1,000</td>
+      <td>
+        <strong>Outstanding application of AI to microscopy</strong>
+      </td>
+    </tr>
     <!-- Anthropic -->
     <tr>
       <td style="text-align:center; vertical-align:middle;">
@@ -224,18 +248,6 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
       <td>TBA</td>
       <td>
         TBA
-      </td>
-    </tr>
-    <!-- Theia Scientific -->
-    <tr>
-      <td style="text-align:center; vertical-align:middle;">
-        <a href="https://theiascientific.com" target="_blank" rel="noopener">
-          <img src="{{ '/assets/TheiaScientific.png' | relative_url }}" alt="Theia Scientific" style="max-height:75px;">
-        </a>
-      </td>
-      <td>$1,000</td>
-      <td>
-        <strong>Outstanding application of AI to microscopy</strong>
       </td>
     </tr>
     <!-- MSA Student Council -->

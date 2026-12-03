@@ -174,6 +174,26 @@ permalink: /sponsors/
     <img src="{{ '/assets/renaissance.png' | relative_url }}" alt="Renaissance Philanthropy Logo">
   </a> -->
 
+  <!-- Quantum Design -->
+  <a href="https://qdusa.com/" class="sponsor-logo-card" target="_blank" rel="noopener" title="Quantum Design">
+    <img src="{{ '/assets/QD.svg' | relative_url }}" alt="Quantum Design Logo">
+  </a>
+
+<!-- Covalent Metrology -->
+  <a href="https://covalentmetrology.com" class="sponsor-logo-card" target="_blank" rel="noopener" title="Covalent Metrology">
+    <img src="{{ '/assets/covalent.png' | relative_url }}" alt="Covalent Metrology">
+  </a>
+
+<!-- NTT DATA -->
+  <a href="https://www.nttdata.com/en-us" class="sponsor-logo-card" target="_blank" rel="noopener" title="NTT DATA">
+    <img src="{{ '/assets/nttdata.svg' | relative_url }}" alt="NTT DATA">
+  </a>
+
+  <!-- Park Systems -->
+  <a href="https://www.parksystems.com/" class="sponsor-logo-card" target="_blank" rel="noopener" title="Zurich Instruments">
+    <img src="{{ '/assets/parksystems.svg' | relative_url }}" alt="Park Systems Logo">
+  </a>
+
   <!-- Nanosurf -->
   <a href="https://www.nanosurf.com/" class="sponsor-logo-card" target="_blank" rel="noopener" title="Nanosurf">
     <img src="{{ '/assets/nanosurf.svg' | relative_url }}" alt="Nanosurf Logo">
@@ -182,11 +202,6 @@ permalink: /sponsors/
   <!-- Zurich Instruments -->
   <a href="https://www.zhinst.com" class="sponsor-logo-card" target="_blank" rel="noopener" title="Zurich Instruments">
     <img src="{{ '/assets/zhinst.svg' | relative_url }}" alt="Zurich Instruments Logo">
-  </a>
-
-  <!-- Park Systems -->
-  <a href="https://www.parksystems.com/" class="sponsor-logo-card" target="_blank" rel="noopener" title="Zurich Instruments">
-    <img src="{{ '/assets/parksystems.svg' | relative_url }}" alt="Park Systems Logo">
   </a>
 
   <!-- Waviks -->
@@ -204,11 +219,6 @@ permalink: /sponsors/
     <img src="{{ '/assets/DECTRIS.png' | relative_url }}" alt="DECTRIS Logo">
   </a>
 
-  <!-- Quantum Design -->
-  <a href="https://qdusa.com/" class="sponsor-logo-card" target="_blank" rel="noopener" title="Quantum Design">
-    <img src="{{ '/assets/QD.svg' | relative_url }}" alt="Quantum Design Logo">
-  </a>
-
   <!-- Oxford Instruments - Asylum Research -->
   <a href="https://afm.oxinst.com/" class="sponsor-logo-card" target="_blank" rel="noopener" title="Oxford Instruments - Asylum Research">
     <img src="{{ '/assets/asylum.png' | relative_url }}" alt="Oxford Instruments - Asylum Research Logo">
@@ -223,25 +233,20 @@ permalink: /sponsors/
   <a href="https://www.anthropic.com/" class="sponsor-logo-card" target="_blank" rel="noopener" title="Anthropic">
     <img src="{{ '/assets/Anthropic.svg' | relative_url }}" alt="Anthropic">
   </a>
-      
-<!-- Constructor Labs -->
-  <a href="https://constructorlabs.org/" class="sponsor-logo-card" target="_blank" rel="noopener" title="Constructor Labs">
-    <img src="{{ '/assets/C-Labs.png' | relative_url }}" alt="Constructor Labs">
-  </a>
-
-<!-- Covalent Metrology -->
-  <a href="https://covalentmetrology.com" class="sponsor-logo-card" target="_blank" rel="noopener" title="Covalent Metrology">
-    <img src="{{ '/assets/covalent.png' | relative_url }}" alt="Covalent Metrology">
-  </a>
 
 <!-- Theia Scientific -->
   <a href="https://theiascientific.com" class="sponsor-logo-card" target="_blank" rel="noopener" title="Theia Scientific">
     <img src="{{ '/assets/TheiaScientific.png' | relative_url }}" alt="Theia Scientific">
   </a>
-
-<!-- NTT DATA -->
-  <a href="https://www.nttdata.com/en-us" class="sponsor-logo-card" target="_blank" rel="noopener" title="NTT DATA">
-    <img src="{{ '/assets/nttdata.svg' | relative_url }}" alt="NTT DATA">
+      
+<!-- Valency -->
+  <a href="https://www.valency.io/" class="sponsor-logo-card" target="_blank" rel="noopener" title="Valency">
+    <img src="{{ '/assets/valency.svg' | relative_url }}" alt="Valency">
+  </a>
+      
+<!-- Constructor Labs -->
+  <a href="https://constructorlabs.org/" class="sponsor-logo-card" target="_blank" rel="noopener" title="Constructor Labs">
+    <img src="{{ '/assets/C-Labs.png' | relative_url }}" alt="Constructor Labs">
   </a>
 
 <!-- MSA Student Council -->

@@ -419,7 +419,7 @@ published: true
   </p> 
   <div class="logo-row" style="margin-top:10px;">    
     <!-- <img src="{{ '/assets/renaissance.png' | relative_url }}"  style="max-height:64px;"> -->
-    <img src="{{ '/assets/covalent.png' | relative_url }}"  style="max-height:64px;">
+    <img src="{{ '/assets/covalent.png' | relative_url }}"  style="max-height:54px;">
     <img src="{{ '/assets/nttdata.svg' | relative_url }}"  style="max-height:64px;">
     <img src="{{ '/assets/QD.svg' | relative_url }}"  style="max-height:64px;">
     <img src="{{ '/assets/parksystems.svg' | relative_url }}"  style="max-height:64px;">
@@ -432,6 +432,7 @@ published: true
     <img src="{{ '/assets/DECTRIS.png' | relative_url }}"  style="max-height:64px;">
     <img src="{{ '/assets/waviks.png' | relative_url }}"  style="max-height:44px;">
     <img src="{{ '/assets/tf_logo.svg' | relative_url }}"  style="max-height:64px;">
+    <img src="{{ '/assets/valency.svg' | relative_url }}"  style="max-height:54px;">
     <img src="{{ '/assets/DENS.png' | relative_url }}"  style="max-height:64px;">
     <img src="{{ '/assets/C-Labs.png' | relative_url }}"  style="max-height:64px;">
     <img src="{{ '/assets/msa_stc.png' | relative_url }}"  style="max-height:64px;">
