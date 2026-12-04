@@ -340,7 +340,7 @@ document.addEventListener("DOMContentLoaded", function () {
     'University of Leeds - Leeds, UK',
     'Trinity College Dublin - Dublin, Ireland',
     'Ulster University - Belfast, UK',
-    'Institute of Industrial Science, The University of Tokyo - Japan',
+    // 'Institute of Industrial Science, The University of Tokyo - Japan',
     'Institute of Materials Science of Barcelona - Barcelona, Spain',
     'Korea Advanced Institute of Science & Technology (KAIST) - Republic of Korea',
     'AISCIA Informatics - Doha, Qatar',

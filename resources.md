@@ -59,6 +59,24 @@ published: true
 </div>
 
 <div class="section-card">
+  <h2>Valency MCP</h2>
+  <p>
+    Valency MCP connects the AI assistant you already use, like Claude or ChatGPT, to current scientific papers, so answers link back to real sources. It's free for academics and non-profits, and Valency is sponsoring a prize for the best use of it.<br>
+    <strong>Sign up</strong>: Create a free account at 
+    <a href="https://app.valency.io/hub-signup?utm_source=partner&utm_medium=event&utm_campaign=michack3&utm_content=hub-signup"
+       target="_blank" rel="noopener noreferrer" style="color:#3366cc; text-decoration:none;">Sign-up for Valency</a>
+     then follow the setup guide at 
+    <a href="https://docs.valency.io/?utm_source=partner&utm_medium=event&utm_campaign=michack3&utm_content=setup-guide"
+       target="_blank" rel="noopener noreferrer" style="color:#3366cc; text-decoration:none;">Valency Setup Guide</a>.<br>
+    <strong>Free vs. paid AI plans</strong>: Valency MCP costs nothing, and you don't need a paid AI plan to qualify for the prize. Free Claude and ChatGPT plans can run it, but they limit how much you can do each day. Finding and citing papers uses very little, so most teams will be fine. If you plan to use it heavily, a paid plan for one month is inexpensive and can be cancelled. The prize is judged on how well Valency MCP helped your project, not on how many searches you ran.<br>
+    <em>Need help? Ask in the <a href="https://join.slack.com/t/mic-hackathon/shared_invite/zt-4ikv3r6zk-3bv~CIq132fMCQ0kNvct5A">Slack channel</a>. Tom Kissane will be there to help, or email 
+    <a href="mailto:tom@valency.io">tom@valency.io</a></em>.<br><br>
+    <a href="https://docs.valency.io/?utm_source=partner&utm_medium=event&utm_campaign=michack3&utm_content=setup-guide" rel="noopener noreferrer" style="color:#3366cc; text-decoration:none;">Setup Guide and Videos</a>  |  
+    <a href="https://docs.valency.io/reference/examples/?utm_source=partner&utm_medium=event&utm_campaign=michack3&utm_content=examples" rel="noopener noreferrer" style="color:#3366cc; text-decoration:none;">Valency Example Prompts</a>
+  </p>
+</div>
+
+<div class="section-card">
   <h2>FAQ</h2>
   <p>Looking for answers? Visit the full Frequently Asked Questions page.</p>
   <p>

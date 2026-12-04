@@ -240,7 +240,7 @@ permalink: /sponsors/
   </a>
       
 <!-- Valency -->
-  <a href="https://www.valency.io/" class="sponsor-logo-card" target="_blank" rel="noopener" title="Valency">
+  <a href="https://www.valency.io/?utm_source=partner&utm_medium=event&utm_campaign=michack3&utm_content=website" class="sponsor-logo-card" target="_blank" rel="noopener" title="Valency">
     <img src="{{ '/assets/valency.svg' | relative_url }}" alt="Valency">
   </a>
       

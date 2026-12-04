@@ -169,13 +169,13 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
     <!-- Valency -->
     <tr>
       <td rowspan="1" style="text-align:center; vertical-align:middle;">
-        <a href="https://www.valency.io/" target="_blank" rel="noopener">
+        <a href="https://www.valency.io/?utm_source=partner&utm_medium=event&utm_campaign=michack3&utm_content=website" target="_blank" rel="noopener">
           <img src="{{ '/assets/valency.svg' | relative_url }}" alt="Valency" style="max-height:55px;">
         </a>
       </td>
-      <td>$1,500</td>
+      <td>$1,500 <em>($750 for first place, <br>$500 for second place, <br>$250 for third place)</em></td>
       <td>
-       TBA
+       <strong>Best Use of Valency MCP</strong>
       </td>
     </tr>
     <!-- Zurich Instruments -->
