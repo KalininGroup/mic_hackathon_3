@@ -80,8 +80,9 @@ published: true
        target="_blank" rel="noopener noreferrer" style="color:#3366cc; text-decoration:none;">
        Microscopy Hackathon 3 exclusive Playground App
     </a>
-      provides a ready-to-use environment for digital twins, AI agents, workflow automation, and microscopy innovation.<br>
-     <em>Availability: The Digital Twin and Playground App are currently under active development. The team is preparing a public release and documentation, with additional details and access information to be shared once available.</em>
+      provides a ready-to-use environment for digital twins, AI agents, workflow automation, and microscopy innovation.<br><br>
+     <a href="https://github.com/ben-mengz/EDMORE/releases/tag/v0.4.0" target="_blank" rel="noopener noreferrer" style="color:#3366cc; text-decoration:none;">
+     The latest EDMORE release</a>
   </p>
 </div>
 

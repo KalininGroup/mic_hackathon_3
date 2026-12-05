@@ -271,7 +271,10 @@ menu_icon: house-door
 </div>
 
 <div class="section-card">
-  <h2>Timeline</h2>
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+    <h2 style="margin-bottom: 0;">Timeline</h2>
+    <a href="{{ '/agenda/' | relative_url }}" class="btn-cta">Agenda</a>
+  </div>
   <table class="table-soft">
     <thead><tr><th>Phase</th><th>Date</th><th>Description</th></tr></thead>
     <tbody>
