@@ -256,7 +256,8 @@
     { id:"site-iith", name:"Indian Institute of Technology Hyderabad", city:"Hyderabad, India", lat:17.594687, lon:78.123063 },
     { id:"site-tfs", name:"Thermo Fisher Scientific – Eindhoven", city:"Eindhoven, Netherlands", lat:51.469218, lon:5.421370 },
     { id:"site-biosense", name:"BioSense Institute", city:"Novi Sad, Serbia", lat:45.244937, lon:19.854312 },
-    { id:"site-ucinci", name:"University of Cincinnati", city:"Cincinnati, OH, USA", lat:39.1311, lon:-84.5160},
+    { id:"site-ucinci", name:"University of Cincinnati", city:"Cincinnati, OH, USA", lat:39.1311, lon:-84.5160 },
+    { id:"site-bnl", name:"Brookhaven National Laboratory", city:"Upton, NY, USA", lat:40.865813, lon:-72.883813 },
   ]
 
   const map = L.map('worldmap', { scrollWheelZoom: false });
@@ -408,6 +409,21 @@
       <div class="site-actions">
         <a href="https://maps.google.com/?q=Baylor%20University" target="_blank" rel="noopener">Map</a>
         <a href="/registration/?site=Baylor%20University" class="btn-primary">Register</a>
+      </div>
+    </div>
+    <!-- Brookhaven National Laboratory -->
+    <div class="site-card" id="site-bnl">
+      <span class="badge">New York, USA</span>
+      <h3>Brookhaven National Laboratory</h3>
+      <img class="site-logo" src="/assets/bnl.svg" alt="Brookhaven National Laboratory logo" style="max-height:64px;" />
+      <div class="site-meta">
+        Upton, NY • Building/Room: <em>TBA</em><br />
+        Contact: <em>TBA</em>
+        <!--<br><a href="mailto:EMAIL">EMAIL</a> -->
+      </div>
+      <div class="site-actions">
+        <a href="https://maps.google.com/?q=Brookhaven%20National%20Laboratory%20Rochester%20St" target="_blank" rel="noopener">Map</a>
+        <a href="/registration/?site=Brookhaven%20National%20Laboratory" class="btn-primary">Register</a>
       </div>
     </div>
     <!-- California Institute of Technology -->
@@ -1035,7 +1051,7 @@
       <h3>Constructor University</h3>
       <img class="site-logo" src="/assets/C-Uni.png" alt="Constructor University logo" style="max-height:64px;" />
       <div class="site-meta">
-        Bremen, Germany • Building/Room: <em>TBA</em><br />
+        Bremen, Germany • Building/Room: <em>SH-229 VCR</em><br />
         Contact: TBA
         <!--<br><a href="mailto:EMAIL">EMAIL</a> -->
       </div>

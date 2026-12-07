@@ -179,6 +179,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <label><input type="checkbox" name="entry.1753222212" value="Austrian Centre for Electron Microscopy and Nanoanalysis (FELMI-ZFE) - Graz, Austria"> Austrian Centre for Electron Microscopy and Nanoanalysis (FELMI-ZFE) - Graz, Austria</label>
         <label><input type="checkbox" name="entry.1753222212" value="Baylor University"> Baylor University</label>
         <label><input type="checkbox" name="entry.1753222212" value="BioSense Institute - Novi Sad, Serbia"> BioSense Institute - Novi Sad, Serbia</label>
+        <label><input type="checkbox" name="entry.1753222212" value="Brookhaven National Laboratory"> Brookhaven National Laboratory</label>
         <label><input type="checkbox" name="entry.1753222212" value="California Institute of Technology"> California Institute of Technology</label>
         <label><input type="checkbox" name="entry.1753222212" value="California NanoSystems Institute, University of California, Santa Barbara"> California NanoSystems Institute, University of California, Santa Barbara</label>
         <label><input type="checkbox" name="entry.1753222212" value="Center for Integrated Nanotechnologies (CINT)"> Center for Integrated Nanotechnologies (CINT)</label>
@@ -408,6 +409,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // 'Thermo Fisher Scientific - Eindhoven, Neitherlands',
     // 'BioSense Institute - Novi Sad, Serbia',
     // 'University of Cincinnati',
+    'Brookhaven National Laboratory',
   ];
 
   boxes.forEach(box => {

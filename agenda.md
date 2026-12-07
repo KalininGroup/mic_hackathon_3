@@ -48,12 +48,12 @@ nav_exclude: false
   <h2 class="h-sub">Day 1 – Tuesday, December 15 • Kickoff & Talks</h2>
   <ul class="agenda-list">
     <li>
-      <span class="agenda-time">9:00–9:20 AM EST</span>
-      <strong>Speaker:</strong> Gerd Duscher (University of Tennessee, Knoxville)<br>
-      <em>Topic:</em> Machine Learning in Electron Microscopy: Old and New
+      <span class="agenda-time">9:00–9:15 AM EST</span>
+      <strong>Speaker:</strong> Sergei V. Kalinin (University of Tennessee, Knoxville)<br>
+      Welcome and Introduction
     </li>
     <li>
-      <span class="agenda-time">9:20–9:50 AM EST</span>
+      <span class="agenda-time">9:15–9:40 AM EST</span>
       <strong>Sponsor Talks:</strong>
       <div class="sponsors">
         <span class="sponsor-pill">Craig Hunter – Covalent</span>
@@ -63,21 +63,21 @@ nav_exclude: false
       </div>
     </li>
     <li>
-      <span class="agenda-time">9:50–10:10 AM EST</span>
-      <strong>Speaker:</strong> <!-- Rama K. Vasudevan (Oak Ridge National Laboratory)--> TBA<br>
-      <em>Topic:</em> <!-- Open ecosystems for microscopy: software and experiments in the age of agentic AI --> TBA
+      <span class="agenda-time">9:40–9:50 AM EST</span>
+      <strong>Speaker:</strong> Boris Slautin (University of Tennessee, Knoxville)<br>
+      Problems introdusction
     </li>
     <li>
-      <span class="agenda-time">10:10–10:30 AM EST</span>
-      <strong>Speaker:</strong> Sergei V. Kalinin (University of Tennessee, Knoxville)<br>
-      <em>Topic:</em> Microscopy for Materials Discovery and Hackathon Plan
+      <span class="agenda-time">9:50–10:00 AM EST</span>
+      <strong>Speaker:</strong> Gerd Duscher (University of Tennessee, Knoxville)<br>
+      Hackathon plan
     </li>
     <li>
-      <span class="agenda-time">10:30–11:00 AM EST</span>
+      <span class="agenda-time">10:00–10:30 AM EST</span>
       Short Break & Last-Minute Team Formation
     </li>
     <li>
-      <span class="agenda-time">11:00 AM EST</span>
+      <span class="agenda-time">10:30 AM EST</span>
       <strong>Hackathon Launch!</strong><br>
       <em>Hacking continues throughout the day.</em>
     </li>
@@ -108,7 +108,7 @@ nav_exclude: false
       Submission procedure will be updated soon...
       <ul style="margin:6px 0 0 22px">
         <li>~2-minute video about the project</li>
-        <li>2-page summary (Google docs preferred)</li>
+        <li>1-2-page summary (Google docs preferred)</li>
         <li>Code – GitHub link or shared drive folder</li>
       </ul>
     </li>
@@ -119,8 +119,8 @@ nav_exclude: false
 <div class="section-card">
   <h2 class="h-sub">Post-Hackathon Activities</h2>
   <ul class="agenda-list">
-    <li><span class="agenda-time">Prize Announcement:</span> <strong>Date TBA</strong> (approximately 1–2 weeks after submission deadline; timing may vary based on submission volume)</li>
-    <li><span class="agenda-time">After Event:</span> Project summaries and results will be compiled and shared with participants. The manuscript will be integrated over the next few months and then shared with participants.</li>
+    <li><span class="agenda-time">Prize Announcement:</span> <strong>Date TBA</strong> (approximately 2–3 weeks after submission deadline; timing may vary based on submission volume)</li>
+    <li><span class="agenda-time">After Event:</span> Project summaries and results will be compiled and shared with participants.</li>
   </ul>
 </div>
 

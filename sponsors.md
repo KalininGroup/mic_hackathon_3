@@ -254,6 +254,11 @@ permalink: /sponsors/
     <img src="{{ '/assets/msa_stc.png' | relative_url }}" alt="MSA Student Counci">
   </a>
 
+<!-- npj Computational Materials -->
+  <a href="https://www.nature.com/npjcompumats/" class="sponsor-logo-card" target="_blank" rel="noopener" title="npj Computational Materials">
+    <img src="{{ '/assets/npj-comput-mater.svg' | relative_url }}" alt="npj Computational Materials">
+  </a>
+
 <!-- COMMAT -->
   <a href="https://www.sciencedirect.com/journal/computational-materials-science" class="sponsor-logo-card" target="_blank" rel="noopener" title="Computational Material Science">
     <img src="{{ '/assets/commat.png' | relative_url }}" alt="Computational Material Science">    
@@ -299,6 +304,12 @@ permalink: /sponsors/
   <a href="https://imaging.epfl.ch/" class="sponsor-logo-card" target="_blank" rel="noopener" title="EPFL Center for Imaging">
     <img src="{{ '/assets/EPFL-Center-for-Imaging.svg' | relative_url }}" alt="EPFL Center for Imaging">    
     <span class="sponsor-site-tag">Lausanne</span>
+  </a>
+
+<!-- AISCIA MENA region award -->
+  <a href="https://www.aiscia.com/" class="sponsor-logo-card" target="_blank" rel="noopener" title="AISCIA">
+    <img src="{{ '/assets/AISCIA.png' | relative_url }}" alt="AISCIA">    
+    <span class="sponsor-site-tag">Qatar</span>
   </a>
   
 </div>
