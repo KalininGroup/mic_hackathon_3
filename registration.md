@@ -399,7 +399,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // 'National Center for Electron Microscopy (NCEM), Lawrence Berkeley National Laboratory',
     // 'University of Texas at San Antonio',
     // 'University of Central Florida',
-    // 'Constructor University - Bremen, Germany',
+    'Constructor University - Bremen, Germany',
     'University of Aveiro - Aveiro, Portugal',
     // 'Imperial College London - London, United Kingdom',
     // 'Auburn University',

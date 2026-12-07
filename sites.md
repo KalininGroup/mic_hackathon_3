@@ -949,7 +949,7 @@ published: true
       <h3>Constructor University</h3>
       <img class="site-logo" src="{{ '/assets/C-Uni.png' | relative_url }}" alt="Constructor University logo" style="max-height:64px;">
       <div class="site-meta">
-        Bremen, Germany • Building/Room: <em>TBA</em><br>
+        Bremen, Germany • Building/Room: <em>SH-229 VCR</em><br>
         Contact: TBA
         <!--<br><a href="mailto:EMAIL">EMAIL</a> -->
       </div>
