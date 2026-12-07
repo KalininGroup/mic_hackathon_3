@@ -65,7 +65,7 @@ nav_exclude: false
     <li>
       <span class="agenda-time">9:40–9:50 AM EST</span>
       <strong>Speaker:</strong> Boris Slautin (University of Tennessee, Knoxville)<br>
-      Problems introdusction
+      Problems introduction
     </li>
     <li>
       <span class="agenda-time">9:50–10:00 AM EST</span>
