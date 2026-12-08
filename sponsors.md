@@ -103,6 +103,62 @@ permalink: /sponsors/
   white-space: nowrap;
 }
 
+/* --- Grant & Federal Support Banner --- */
+.grant-support-box {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.25rem 1.75rem;
+  margin: 0 auto 2.5rem;
+  max-width: 900px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.grant-support-box img {
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.grant-support-text {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #475569;
+}
+
+.grant-support-text strong {
+  color: #1d2a56;
+}
+
+.grant-list {
+  margin: 0.4rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.grant-list li {
+  margin-bottom: 0.2rem;
+}
+
+/* .grant-list strong {
+  display: inline-block;
+  min-width: 60px;
+} */
+
+@media (max-width: 600px) {
+  .grant-support-box {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.25rem;
+  }
+  .grant-list {
+    list-style: none;
+    padding-left: 0;
+  }
+}
+
 /* --- Call to Action Banner --- */
 .cta-banner {
   background: #eef2ff;
@@ -318,6 +374,23 @@ permalink: /sponsors/
     <span class="sponsor-site-tag">Sheffield</span>
   </a>
   
+</div>
+
+<h3 class="sponsor-tier-title">Federal &amp; Grant Support</h3>
+
+<div class="grant-support-box">
+  <img src="{{ '/assets/nsf.png' | relative_url }}" alt="National Science Foundation">
+  <div class="grant-support-text">
+    This event is supported in part by the <strong>National Science Foundation (NSF)</strong> under the following awards:
+    <ul class="grant-list">
+      <li><strong>ATHENA</strong> — NSF Award #2607469 (University of Tennessee, Knoxville. PI Sergei Kalinin)</li>
+      <li><strong>CAMM</strong> — NSF Award #2309083 (University of Tennessee, Knoxville. PI David A Tennant)</li>
+      <li><strong>CAREER</strong> — NSF Award #2441813  (University of Arizona. PI Marat Latypov)</li>
+    </ul>
+    <p style="font-size: 0.7rem; color: #64748b; margin: 0.6rem 0 0;">
+      Any opinions, findings, and conclusions or recommendations expressed in this event are those of the participants and do not necessarily reflect the views of the National Science Foundation.
+    </p>
+  </div>
 </div>
 
 <div class="cta-banner">

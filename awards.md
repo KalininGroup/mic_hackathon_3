@@ -233,9 +233,9 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
           <img src="{{ '/assets/Anthropic.svg' | relative_url }}" alt="Anthropic" style="max-height:25px;">
         </a>
       </td>
-      <td>TBA</td>
+      <td>Claude API credits</td>
       <td>
-        TBA
+        <strong>Three Anthropic awards</strong>: Overall Winner, Overall Runner-up, and The best agent-driven instrument project
       </td>
     </tr>
     <!-- Constructor Labs -->
