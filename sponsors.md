@@ -306,10 +306,16 @@ permalink: /sponsors/
     <span class="sponsor-site-tag">Lausanne</span>
   </a>
 
-<!-- AISCIA MENA region award -->
+<!-- AISCIA -->
   <a href="https://www.aiscia.com/" class="sponsor-logo-card" target="_blank" rel="noopener" title="AISCIA">
     <img src="{{ '/assets/AISCIA.png' | relative_url }}" alt="AISCIA">    
     <span class="sponsor-site-tag">Qatar</span>
+  </a>
+
+<!-- BlueScientific -->
+  <a href="https://www.blue-scientific.com/" class="sponsor-logo-card" target="_blank" rel="noopener" title="BlueScientific">
+    <img src="{{ '/assets/BlueScientific.png' | relative_url }}" alt="BlueScientific">    
+    <span class="sponsor-site-tag">Sheffield</span>
   </a>
   
 </div>

@@ -460,6 +460,7 @@ published: true
     <img src="{{ '/assets/EPFL-AI-Center.svg' | relative_url }}"  style="max-height:44px;">
     <img src="{{ '/assets/EPFL-Center-for-Imaging.svg' | relative_url }}"  style="max-height:64px;">
     <img src="{{ '/assets/AISCIA.png' | relative_url }}"  style="max-height:49px;">
+    <img src="{{ '/assets/BlueScientific.png' | relative_url }}"  style="max-height:64px;">
   </div>
 
   <!-- <p style="margin-top:20px;"><strong>Partners</strong></p>

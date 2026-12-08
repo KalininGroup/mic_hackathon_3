@@ -365,6 +365,18 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
         <strong>MENA Regional Award</strong>
       </td>
     </tr>
+    <!-- BlueScientific - Sheffield award -->
+    <tr>
+      <td style="text-align:center; vertical-align:middle;">
+        <a href="https://www.blue-scientific.com/" target="_blank" rel="noopener">
+          <img src="{{ '/assets/BlueScientific.png' | relative_url }}" alt="BlueScientific" style="max-height:65px;">
+        </a>
+      </td>
+      <td>£500</td>
+      <td>
+        <strong>The best solution at the University of Sheffield</strong>
+      </td>
+    </tr>
   </tbody>
 </table>
 <p><em>Awards are subject to sponsor policies and applicable international compliance regulations.</em></p>
