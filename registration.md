@@ -408,7 +408,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // 'Indian Institute of Technology Hyderabad - Hyderabad, India',
     // 'Thermo Fisher Scientific - Eindhoven, Neitherlands',
     // 'BioSense Institute - Novi Sad, Serbia',
-    // 'University of Cincinnati',
+    'University of Cincinnati',
     'Brookhaven National Laboratory',
   ];
 

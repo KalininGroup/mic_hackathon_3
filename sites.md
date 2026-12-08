@@ -466,7 +466,7 @@ published: true
       <h3>Johns Hopkins University</h3>
       <img class="site-logo" src="{{ '/assets/JHU.png' | relative_url }}" alt="Johns Hopkins University logo" style="max-height:64px;">
       <div class="site-meta">
-        Baltimore, MD • Building/Room: <em>TBA</em><br>
+        Baltimore, MD • Building/Room: <em>Homewood Campus, BSC 204</em><br>bo
         Contact: <em>TBA</em>
         <!--<br><a href="mailto:EMAIL">EMAIL</a> -->
       </div>
