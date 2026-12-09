@@ -960,20 +960,20 @@ published: true
       </div>
     </div>
     <!-- Constructor University - Bremen, Germany -->
-    <div class="site-card" id="site-cu">
+    <!-- <div class="site-card" id="site-cu">
       <span class="badge">Germany</span>
       <h3>Constructor University</h3>
       <img class="site-logo" src="{{ '/assets/C-Uni.png' | relative_url }}" alt="Constructor University logo" style="max-height:64px;">
       <div class="site-meta">
         Bremen, Germany • Building/Room: <em>SH-229 VCR</em><br>
         Contact: TBA
-        <!--<br><a href="mailto:EMAIL">EMAIL</a> -->
+        <br><a href="mailto:EMAIL">EMAIL</a>
       </div>
       <div class="site-actions">
         <a href="https://maps.google.com/?q=Constructor%20University%20Bremen" target="_blank" rel="noopener">Map</a>
         <a href="{{ '/registration/' | relative_url }}?site=Constructor%20University%20-%20Bremen,%20Germany" class="btn-primary">Register</a>
       </div>
-    </div>
+    </div> -->
     <!-- Ernst Ruska-Centre for Microscopy and Spectroscopy with Electrons - Jülich, Germany -->
     <div class="site-card" id="site-erc">
       <span class="badge">Germany</span>

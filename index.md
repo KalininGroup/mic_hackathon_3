@@ -196,7 +196,7 @@ menu_icon: house-door
     <div>Austrian Centre for Electron Microscopy and Nanoanalysis (FELMI-ZFE), Austria</div>
     <div>BioSense Institute, Serbia</div>
     <div>Chalmers University of Technology, Sweden</div>
-    <div>Constructor University, Germany</div>
+    <!-- <div>Constructor University, Germany</div> -->
     <div>Ernst Ruska-Centre for Microscopy and Spectroscopy with Electrons, Germany</div>
     <div>Friedrich-Alexander-Universität, Germany</div>
     <div>Humboldt University of Berlin, Germany</div>

@@ -186,7 +186,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <label><input type="checkbox" name="entry.1753222212" value="Chalmers University of Technology - Gothenburg, Sweden"> Chalmers University of Technology - Gothenburg, Sweden</label>
         <label><input type="checkbox" name="entry.1753222212" value="Colorado School of Mines"> Colorado School of Mines</label>
         <label><input type="checkbox" name="entry.1753222212" value="Columbia University"> Columbia University</label>
-        <label><input type="checkbox" name="entry.1753222212" value="Constructor University - Bremen, Germany"> Constructor University - Bremen, Germany</label>
+        <!-- <label><input type="checkbox" name="entry.1753222212" value="Constructor University - Bremen, Germany"> Constructor University - Bremen, Germany</label> -->
         <label><input type="checkbox" name="entry.1753222212" value="Duke University"> Duke University</label>
         <label><input type="checkbox" name="entry.1753222212" value="Ernst Ruska-Centre for Microscopy and Spectroscopy with Electrons - Jülich, Germany"> Ernst Ruska-Centre for Microscopy and Spectroscopy with Electrons - Jülich, Germany</label>
         <label><input type="checkbox" name="entry.1753222212" value="Friedrich-Alexander-Universität - Erlangen, Germany"> Friedrich-Alexander-Universität - Erlangen, Germany</label>
@@ -399,8 +399,8 @@ document.addEventListener("DOMContentLoaded", function () {
     // 'University of Connecticut',
     // 'National Center for Electron Microscopy (NCEM), Lawrence Berkeley National Laboratory',
     // 'University of Texas at San Antonio',
-    // 'University of Central Florida',
-    'Constructor University - Bremen, Germany',
+    // // 'University of Central Florida',
+    // 'Constructor University - Bremen, Germany',
     'University of Aveiro - Aveiro, Portugal',
     // 'Imperial College London - London, United Kingdom',
     // 'Auburn University',

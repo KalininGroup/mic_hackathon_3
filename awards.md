@@ -241,7 +241,7 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
     <!-- Constructor Labs -->
     <tr>
       <td style="text-align:center; vertical-align:middle;">
-        <a href="https://constructorlabs.org/" target="_blank" rel="noopener">
+        <a href="https://constructorlabs.org/constructor-challenge-award-terms/" target="_blank" rel="noopener">
           <img src="{{ '/assets/C-Labs.png' | relative_url }}" alt="Constructor Labs" style="max-height:65px;">
         </a>
       </td>
