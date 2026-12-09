@@ -69,7 +69,7 @@ published: true
     <a href="https://docs.valency.io/?utm_source=partner&utm_medium=event&utm_campaign=michack3&utm_content=setup-guide"
        target="_blank" rel="noopener noreferrer" style="color:#3366cc; text-decoration:none;">Valency Setup Guide</a>.<br>
     <strong>Free vs. paid AI plans</strong>: Valency MCP costs nothing, and you don't need a paid AI plan to qualify for the prize. Free Claude and ChatGPT plans can run it, but they limit how much you can do each day. Finding and citing papers uses very little, so most teams will be fine. If you plan to use it heavily, a paid plan for one month is inexpensive and can be cancelled. The prize is judged on how well Valency MCP helped your project, not on how many searches you ran.<br>
-    <em>Need help? Ask in the <a href="https://join.slack.com/t/mic-hackathon/shared_invite/zt-4ikv3r6zk-3bv~CIq132fMCQ0kNvct5A">Slack channel</a>. Tom Kissane will be there to help, or email 
+    <em>Need help? Ask in the <a href="https://join.slack.com/t/mic-hackathon/shared_invite/zt-4jwkw8moj-_UYRwIcsIZgUjmk6KyM0dQ">Slack channel</a>. Tom Kissane will be there to help, or email 
     <a href="mailto:tom@valency.io">tom@valency.io</a></em>.<br><br>
     <a href="https://docs.valency.io/?utm_source=partner&utm_medium=event&utm_campaign=michack3&utm_content=setup-guide" rel="noopener noreferrer" style="color:#3366cc; text-decoration:none;">Setup Guide and Videos</a>  |  
     <a href="https://docs.valency.io/reference/examples/?utm_source=partner&utm_medium=event&utm_campaign=michack3&utm_content=examples" rel="noopener noreferrer" style="color:#3366cc; text-decoration:none;">Valency Example Prompts</a>

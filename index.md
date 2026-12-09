@@ -287,7 +287,7 @@ menu_icon: house-door
       <tr>
         <td>Team Formation</td>
         <td>Now - Dec 15</td>
-        <td><a href="https://join.slack.com/t/mic-hackathon/shared_invite/zt-4ikv3r6zk-3bv~CIq132fMCQ0kNvct5A">Join Slack</a>, and find collaborators.</td>
+        <td><a href="https://join.slack.com/t/mic-hackathon/shared_invite/zt-4jwkw8moj-_UYRwIcsIZgUjmk6KyM0dQ">Join Slack</a>, and find collaborators.</td>
       </tr>
       <tr>
         <td>Challenges release</td>
@@ -337,7 +337,7 @@ menu_icon: house-door
   </p>
   <!-- <p style="margin-top:5px;"><i>Access links coming soon!</i></p> -->
   <ul>
-    <li><a href="https://join.slack.com/t/mic-hackathon/shared_invite/zt-4ikv3r6zk-3bv~CIq132fMCQ0kNvct5A">Join the Slack workspace</a></li>
+    <li><a href="https://join.slack.com/t/mic-hackathon/shared_invite/zt-4jwkw8moj-_UYRwIcsIZgUjmk6KyM0dQ">Join the Slack workspace</a></li>
     <li>Access to the Miro Board to overview challenges and create teams will be provided on December 14, 2026</li>
   </ul>
 </div>
