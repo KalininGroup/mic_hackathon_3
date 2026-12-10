@@ -97,7 +97,7 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
       </td>
       <td>$10,000</td>
       <td>
-       <strong>Quantum Design Award</strong>: Overall Winner ($7,000) and Category Award ($3,000, category TBA)
+       <strong>Quantum Design Award</strong>: Overall Winner ($7,000) and <br>The QD Beyond The Surface Award ($3,000)
       </td>
     </tr>
     <!-- <tr>
@@ -130,6 +130,18 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
         TBA
       </td>
     </tr>
+    <!-- Oxford Instruments - Asylum Research -->
+    <tr>
+      <td style="text-align:center; vertical-align:middle;">
+        <a href="https://afm.oxinst.com/" target="_blank" rel="noopener">
+          <img src="{{ '/assets/asylum.png' | relative_url }}" alt="Oxford Instruments - Asylum Research" style="max-height:35px;">
+        </a>
+      </td>
+      <td>$4,000</td>
+      <td>
+        <strong>The Best AFM/SPM Project</strong>
+      </td>
+    </tr>
     <!-- Nanosurf -->
     <tr>
       <td rowspan="1" style="text-align:center; vertical-align:middle;">
@@ -152,18 +164,6 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
       <td>$3,000</td>
       <td>
        <strong>Park Innovation Award</strong>
-      </td>
-    </tr>
-    <!-- Oxford Instruments - Asylum Research -->
-    <tr>
-      <td style="text-align:center; vertical-align:middle;">
-        <a href="https://afm.oxinst.com/" target="_blank" rel="noopener">
-          <img src="{{ '/assets/asylum.png' | relative_url }}" alt="Oxford Instruments - Asylum Research" style="max-height:35px;">
-        </a>
-      </td>
-      <td>$1,500</td>
-      <td>
-        <strong>Best AFM/SPM Project</strong>
       </td>
     </tr>
     <!-- Valency -->

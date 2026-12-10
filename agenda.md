@@ -30,7 +30,7 @@ nav_exclude: false
 .note{font-size:.95rem;color:#475467;margin-top:12px}
 .agenda-list{list-style:none;padding-left:0;margin:0}
 .agenda-list li{padding:8px 0;border-bottom:1px dashed #e7ebf3}
-.agenda-time{font-weight:700;color:#0f1d44;margin-right:6px;white-space:nowrap}
+.agenda-time{font-weight:500;color:#0f1d44;margin-right:6px;white-space:nowrap}
 .badge{display:inline-block;padding:2px 8px;border-radius:999px;
   font-size:.8rem;border:1px solid #d9e0ef;background:#f4f7ff;color:#1d2a56;margin-left:6px}
 .sponsors{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
@@ -48,29 +48,35 @@ nav_exclude: false
   <h2 class="h-sub">Day 1 – Tuesday, December 15 • Kickoff & Talks</h2>
   <ul class="agenda-list">
     <li>
-      <span class="agenda-time">9:00–9:15 AM EST</span>
-      <strong>Speaker:</strong> Sergei V. Kalinin (University of Tennessee, Knoxville)<br>
-      Welcome and Introduction
+      <span class="agenda-time">9:00–9:10 AM EST</span>
+      <strong>Welcome and Introduction</strong> <br>
+      Sergei V. Kalinin (University of Tennessee, Knoxville)
+    </li>
+    <li>
+      <span class="agenda-time">9:10–9:15 AM EST</span>
+      <strong>Opening Remarks from UT Leadership</strong> <br>
+      Deborah Crawford (University of Tennessee, Knoxville)
     </li>
     <li>
       <span class="agenda-time">9:15–9:40 AM EST</span>
-      <strong>Sponsor Talks:</strong>
+      <strong>Sponsor & Partner Remarks</strong>
       <div class="sponsors">
         <span class="sponsor-pill">Craig Hunter – Covalent</span>
         <span class="sponsor-pill">Jude Olesh – NTT DATA</span>
+        <span class="sponsor-pill">Andrey Ustyuzhanin – Constructor Labs</span>
         <span class="sponsor-pill">Kamyar Barakati – MSA Student Counci</span>
        <!-- <span class="sponsor-pill">John Phipps – Institute for Advanced Materials & Manufacturing, UTK</span> -->
       </div>
     </li>
     <li>
       <span class="agenda-time">9:40–9:50 AM EST</span>
-      <strong>Speaker:</strong> Boris Slautin (University of Tennessee, Knoxville)<br>
-      Problems introduction
+      <strong>Challenge & Problem Overview</strong><br>
+      Boris Slautin (University of Tennessee, Knoxville)
     </li>
     <li>
       <span class="agenda-time">9:50–10:00 AM EST</span>
-      <strong>Speaker:</strong> Gerd Duscher (University of Tennessee, Knoxville)<br>
-      Hackathon plan
+      <strong>Hackathon plan</strong><br>
+      Gerd Duscher (University of Tennessee, Knoxville)
     </li>
     <li>
       <span class="agenda-time">10:00–10:30 AM EST</span>

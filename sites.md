@@ -765,7 +765,7 @@ published: true
       <h3>University of Texas at Arlington</h3>
       <img class="site-logo" src="{{ '/assets/uta.svg' | relative_url }}" alt="University of Texas at Arlington logo" style="max-height:64px;">
       <div class="site-meta">
-        Arlington, TX • Building/Room: <em>TBA</em><br>
+        Arlington, TX • Building/Room: <em>PKH 105</em><br>
         Contact: <em>TBA</em>
         <!--<br><a href="mailto:EMAIL">EMAIL</a> -->
       </div>
@@ -795,7 +795,7 @@ published: true
       <h3>University of Texas at San Antonio</h3>
       <img class="site-logo" src="{{ '/assets/utsa.svg' | relative_url }}" alt="UT San Antonio logo" style="max-height:64px;">
       <div class="site-meta">
-        San Antonio, TX • Building/Room: <em>TBA</em><br>
+        San Antonio, TX • Building/Room: <em>AET 3.328</em><br>
         Contact: TBA
         <!--<br><a href="mailto:EMAIL">EMAIL</a> -->
       </div>
