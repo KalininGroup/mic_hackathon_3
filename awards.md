@@ -90,22 +90,22 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
     </tr> -->
     <!-- Quantum Design -->
     <tr>
-      <td rowspan="1" style="text-align:center; vertical-align:middle;">
+      <td rowspan="2" style="text-align:center; vertical-align:middle;">
         <a href="https://qdusa.com/" target="_blank" rel="noopener">
           <img src="{{ '/assets/QD.svg' | relative_url }}" alt="Quantum Design" style="max-height:55px;">
         </a>
       </td>
-      <td>$10,000</td>
+      <td>$7,000</td>
       <td>
-       <strong>Quantum Design Award</strong>: Overall Winner ($7,000) and <br>The QD Beyond The Surface Award ($3,000)
+       <strong>Quantum Design Award</strong> (Overall Winner)
       </td>
     </tr>
-    <!-- <tr>
+    <tr>
       <td>$3,000</td>
         <td>
-        TBA
+        <strong>The QD Beyond The Surface Award</strong>
         </td>
-    </tr> -->
+    </tr>
     <!-- Covalent Metrology -->
     <tr>
       <td rowspan="1" style="text-align:center; vertical-align:middle;">

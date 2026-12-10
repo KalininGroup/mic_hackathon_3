@@ -61,6 +61,7 @@ nav_exclude: false
       <span class="agenda-time">9:15–9:40 AM EST</span>
       <strong>Sponsor & Partner Remarks</strong>
       <div class="sponsors">
+        <span class="sponsor-pill">Stefano Spagna – Quantum Design</span>
         <span class="sponsor-pill">Craig Hunter – Covalent</span>
         <span class="sponsor-pill">Jude Olesh – NTT DATA</span>
         <span class="sponsor-pill">Andrey Ustyuzhanin – Constructor Labs</span>
