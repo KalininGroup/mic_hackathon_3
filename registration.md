@@ -382,7 +382,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // 'Duke University',
     // 'Austrian Centre for Electron Microscopy and Nanoanalysis (FELMI-ZFE) - Graz, Austria',
     // 'University of Wyoming',
-    // 'University of Illinois Urbana-Champaign (UIUC)',
+    'University of Illinois Urbana-Champaign (UIUC)',
     // 'Friedrich-Alexander-Universität - Erlangen, Germany',
     // 'University of California Merced',
     'Baylor University',
