@@ -173,10 +173,10 @@ permalink: /event/
 
 Registration for the AI/ML Microscopy Hackathon 3 is now open.
 
-Currently we received **1690 registrations**, with participants joining from universities, national laboratories, and industry worldwide.
+Currently we received **1790 registrations**, with participants joining from universities, national laboratories, and industry worldwide.
 
-- **Online participation:** 658 registered participants  
-- **Local site participation:** 1,032 participants across 80 host institutions
+- **Online participation:** 752 registered participants  
+- **Local site participation:** 1,038 participants across 80 host institutions
 
 This page will share live snapshots from the ongoing hackathon, including online sessions and local site activities, and will continue to be updated throughout the event.
 

@@ -373,6 +373,12 @@ permalink: /sponsors/
     <img src="{{ '/assets/BlueScientific.png' | relative_url }}" alt="BlueScientific">    
     <span class="sponsor-site-tag">Sheffield</span>
   </a>
+
+<!-- TU Wien -->
+  <a href="https://www.tuwien.at/en/" class="sponsor-logo-card" target="_blank" rel="noopener" title="TU Wien">
+    <img src="{{ '/assets/TUWien_support.png' | relative_url }}" alt="TU Wien">    
+    <span class="sponsor-site-tag">Vienna</span>
+  </a>
   
 </div>
 
