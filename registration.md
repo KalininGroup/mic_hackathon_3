@@ -21,7 +21,7 @@ published: true
   Registration will be open soon. Stay tuned!
 </div> -->
 
-<!-- <div style="
+<div style="
   background: #fdecea;
   border:1px solid #f5c2c0;
   color: #b71c1c;
@@ -36,13 +36,13 @@ published: true
     (aslautin@utk.edu)
   </a>
   to request access for online attendance.
-</div> -->
+</div>
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   const form = document.getElementById("reg-card");
   if (form) {
-    form.style.display = "block"; // block - show entire form | none - hide entire form
+    form.style.display = "none"; // block - show entire form | none - hide entire form
   }
 });
 </script>
@@ -116,11 +116,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
 </style>
 
-<p class="hint">
+<!-- <p class="hint">
   Pick the site that’s closest to you (or choose <strong><a href="{{ '/registration/' | relative_url }}?site=Online" class="btn-primary;" style="color: #3a7bd5; text-decoration: underline; cursor: pointer;">Online</a></strong>). 
   <br><br>
   <em><strong>Note:</strong> Our list of co-hosting universities is continually expanding! We recommend registering now to get early access to Slack channel for team building. If a location closer to you is announced later, you can easily change your site selection by replying to your confirmation email.</em><br><br>
-</p>
+</p> -->
 
 
 {% raw %}
@@ -328,7 +328,7 @@ document.addEventListener("DOMContentLoaded", function () {
   // Comment specific site out with // to lock it.
   // If a site is COMMENTED OUT in this list, it will be greyed out and locked.
   const openSites = [
-    'Online',
+    //'Online',
     // 'University of Tennessee, Knoxville',
     // 'Italian Institute of Technology - Genoa, Italy',
     // 'North Carolina State University',
@@ -343,7 +343,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // 'Ulster University - Belfast, UK',
     // 'Institute of Industrial Science, The University of Tokyo - Japan',
     // 'Institute of Materials Science of Barcelona - Barcelona, Spain',
-    'Korea Advanced Institute of Science & Technology (KAIST) - Republic of Korea',
+    //'Korea Advanced Institute of Science & Technology (KAIST) - Republic of Korea',
     // 'AISCIA Informatics - Doha, Qatar',
     // 'University of Sheffield - Sheffield, UK',
     // 'Ernst Ruska-Centre for Microscopy and Spectroscopy with Electrons - Jülich, Germany',
@@ -373,7 +373,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // 'Center for Integrated Nanotechnologies (CINT)',
     // 'University of Colorado Boulder',
     // 'University of Washington',
-    'University of Southern California',
+    //'University of Southern California',
     // 'University of Florida',
     // 'California Institute of Technology',
     // 'California NanoSystems Institute, University of California, Santa Barbara',
@@ -382,10 +382,10 @@ document.addEventListener("DOMContentLoaded", function () {
     // 'Duke University',
     // 'Austrian Centre for Electron Microscopy and Nanoanalysis (FELMI-ZFE) - Graz, Austria',
     // 'University of Wyoming',
-    'University of Illinois Urbana-Champaign (UIUC)',
+    //'University of Illinois Urbana-Champaign (UIUC)',
     // 'Friedrich-Alexander-Universität - Erlangen, Germany',
     // 'University of California Merced',
-    'Baylor University',
+    //'Baylor University',
     // 'Indian Institute of Technology Delhi - New Delhi, India',
     // 'Linköping University - Linköping, Sweden',
     // 'Indian Institute of Science - Bengaluru, India',
@@ -401,15 +401,15 @@ document.addEventListener("DOMContentLoaded", function () {
     // 'University of Texas at San Antonio',
     // // 'University of Central Florida',
     // 'Constructor University - Bremen, Germany',
-    'University of Aveiro - Aveiro, Portugal',
+    //'University of Aveiro - Aveiro, Portugal',
     // 'Imperial College London - London, United Kingdom',
     // 'Auburn University',
     // 'Indian Institute of Technology Kanpur - Kanpur, India',
     // 'Indian Institute of Technology Hyderabad - Hyderabad, India',
     // 'Thermo Fisher Scientific - Eindhoven, Neitherlands',
     // 'BioSense Institute - Novi Sad, Serbia',
-    'University of Cincinnati',
-    'Brookhaven National Laboratory',
+    //'University of Cincinnati',
+    //'Brookhaven National Laboratory',
   ];
 
   boxes.forEach(box => {

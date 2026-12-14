@@ -450,6 +450,7 @@ published: true
     <img src="{{ '/assets/valency.svg' | relative_url }}"  style="max-height:54px;">
     <img src="{{ '/assets/DENS.png' | relative_url }}"  style="max-height:64px;">
     <img src="{{ '/assets/C-Labs.png' | relative_url }}"  style="max-height:64px;">
+    <img src="{{ '/assets/nanomegas.png' | relative_url }}"  style="max-height:44px;">
     <img src="{{ '/assets/msa_stc.png' | relative_url }}"  style="max-height:64px;">
     <img src="{{ '/assets/npj-comput-mater.svg' | relative_url }}"  style="max-height:64px;">
     <img src="{{ '/assets/gatan.png' | relative_url }}"  style="max-height:64px;">

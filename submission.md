@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Submissions
+title: Hackathon Submissions
 menu_title: Submissions
 menu_icon: cloud-upload
 permalink: /submissions/
@@ -44,7 +44,6 @@ nav_exclude: false
 </style>
 
 
-<h2>Hackathon Submissions</h2>
 
 <!-- <table>
   <thead>

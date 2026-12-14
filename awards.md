@@ -250,6 +250,18 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
         <strong>Constructor Challenge Award</strong>
       </td>
     </tr>
+    <!-- NanoMEGAS SRL -->
+    <tr>
+      <td style="text-align:center; vertical-align:middle;">
+        <a href="http://www.nanomegas.com/" target="_blank" rel="noopener">
+          <img src="{{ '/assets/nanomegas.png' | relative_url }}" alt="NanoMEGAS" style="max-height:65px;">
+        </a>
+      </td>
+      <td>€1,000</td>
+      <td>
+        <strong>NanoMEGAS SRL Challenge Award</strong>
+      </td>
+    </tr>
     <!-- MSA Student Council -->
     <tr>
       <td style="text-align:center; vertical-align:middle;">
@@ -298,6 +310,18 @@ nav_order: 40          # adjust position in the menu (lower = earlier)
       <td>Gin-Situ</td>
       <td>
        <strong>Mystery Prize</strong>
+      </td>
+    </tr>
+    <!-- Thermo Fisher Scientific -->
+    <tr>
+      <td style="text-align:center; vertical-align:middle;">
+        <a href="https://www.thermofisher.com" target="_blank" rel="noopener">
+          <img src="{{ '/assets/tf_logo.svg' | relative_url }}" alt="Thermo Fisher Scientific" style="max-height:75px;">
+        </a>
+      </td>
+      <td>$1,500</td>
+      <td>
+       <strong>Thermo Fisher Scientific Award</strong> (USA region)
       </td>
     </tr>
     <!-- EPFL - local award -->

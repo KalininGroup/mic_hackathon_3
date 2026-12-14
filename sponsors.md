@@ -199,7 +199,7 @@ permalink: /sponsors/
 </style>
 
 <p class="sponsor-intro">
-  The Microscopy Hackathon is made possible through the generous support of our industry and institutional partners. Their contributions drive the future of materials science and autonomous microscopy by enabling open collaboration on a global scale.
+  The Microscopy Hackathon is made possible through the generous support of our industry supporters and institutional partners. Their contributions drive the future of materials science and autonomous microscopy by enabling open collaboration on a global scale.
 </p>
 
 <div class="value-prop-grid">
@@ -304,6 +304,11 @@ permalink: /sponsors/
   <a href="https://constructorlabs.org/" class="sponsor-logo-card" target="_blank" rel="noopener" title="Constructor Labs">
     <img src="{{ '/assets/C-Labs.png' | relative_url }}" alt="Constructor Labs">
   </a>
+      
+<!-- NanoMEGAS -->
+  <a href="https://nanomegas.com/" class="sponsor-logo-card" target="_blank" rel="noopener" title="NanoMEGAS">
+    <img src="{{ '/assets/nanomegas.png' | relative_url }}" alt="NanoMEGAS">
+  </a>
 
 <!-- MSA Student Council -->
   <a href="https://microscopy.org/the-student-council-stc/" class="sponsor-logo-card" target="_blank" rel="noopener" title="MSA Student Counci">
@@ -330,6 +335,7 @@ permalink: /sponsors/
   <a href="https://www.thermofisher.com" class="sponsor-logo-card" target="_blank" rel="noopener" title="Thermo Fisher Scientific">
     <img src="{{ '/assets/tf_logo.svg' | relative_url }}" alt="Thermo Fisher Scientific Logo">
     <div style="display:flex; gap:6px; justify-content:center; flex-wrap:wrap;">
+      <span class="sponsor-site-tag">USA</span>
       <span class="sponsor-site-tag">Eindhoven</span>
       <span class="sponsor-site-tag">Tokyo</span>
     </div>
@@ -389,9 +395,10 @@ permalink: /sponsors/
   <div class="grant-support-text">
     This event is supported in part by the <strong>National Science Foundation (NSF)</strong> under the following awards:
     <ul class="grant-list">
-      <li><strong>ATHENA</strong> — NSF Award #2607469 (University of Tennessee, Knoxville. PI Sergei Kalinin)</li>
+      <li><strong>ATHENA</strong> — NSF Award #2607469 (University of Tennessee, Knoxville. PI Sergei V Kalinin)</li>
       <li><strong>CAMM</strong> — NSF Award #2309083 (University of Tennessee, Knoxville. PI David A Tennant)</li>
       <li><strong>CAREER</strong> — NSF Award #2441813  (University of Arizona. PI Marat Latypov)</li>
+      <li><strong>CAREER</strong> — NSF Award #2239545  (Rice University. PI Yimo Han)</li>
     </ul>
     <p style="font-size: 0.7rem; color: #64748b; margin: 0.6rem 0 0;">
       Any opinions, findings, and conclusions or recommendations expressed in this event are those of the participants and do not necessarily reflect the views of the National Science Foundation.
