@@ -65,8 +65,9 @@ nav_exclude: false
         <span class="sponsor-pill">Craig Hunter – Covalent</span>
         <span class="sponsor-pill">Jude Olesh – NTT DATA</span>
         <span class="sponsor-pill">Héctor Corte – Nanosurf</span>
+        <span class="sponsor-pill">Jason Bemis – Oxford Instruments Asylum Research</span>
         <span class="sponsor-pill">Andrey Ustyuzhanin – Constructor Labs</span>
-        <span class="sponsor-pill">Kamyar Barakati – MSA Student Counci</span>
+        <span class="sponsor-pill">Patrick Hays – MSA Student Counci</span>
       </div>
     </li>
     <li>
@@ -77,15 +78,15 @@ nav_exclude: false
     <li>
       <span class="agenda-time">9:50–10:00 AM EST</span>
       <strong>Hackathon plan</strong><br>
-      Gerd Duscher (University of Tennessee, Knoxville)
+      Gerd Duscher (University of Tennessee, Knoxville)<br>
+      Alla Slautina (University of Tennessee, Knoxville)
     </li>
     <li>
-      <span class="agenda-time">10:00–10:30 AM EST</span>
+      <span class="agenda-time">10:00 AM EST</span>
+      <strong>Hackathon Launch!</strong><br>
+    <li>
       Short Break & Last-Minute Team Formation
     </li>
-    <li>
-      <span class="agenda-time">10:30 AM EST</span>
-      <strong>Hackathon Launch!</strong><br>
       <em>Hacking continues throughout the day.</em>
     </li>
 
