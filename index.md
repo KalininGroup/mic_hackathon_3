@@ -292,7 +292,7 @@ menu_icon: house-door
       <tr>
         <td>Challenges release</td>
         <td>Dec 14</td>
-        <td>Access to Miro Board and team formation.</td>
+        <td>Access to <a href="https://miro.com/app/board/uXjVH5mMH78=/">Miro Board</a> and team formation.</td>
       </tr>
       <tr>
         <td>Hackathon Start</td>
@@ -338,7 +338,7 @@ menu_icon: house-door
   <!-- <p style="margin-top:5px;"><i>Access links coming soon!</i></p> -->
   <ul>
     <li><a href="https://join.slack.com/t/mic-hackathon/shared_invite/zt-4jwkw8moj-_UYRwIcsIZgUjmk6KyM0dQ">Join the Slack workspace</a></li>
-    <li>Access to the Miro Board to overview challenges and create teams will be provided on December 14, 2026</li>
+    <li>Explore the challenges on the <a href="https://miro.com/app/board/uXjVH5mMH78=/">Miro Board</a></li>
   </ul>
 </div>
 
