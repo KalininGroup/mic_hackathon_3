@@ -54,6 +54,12 @@ menu_icon: house-door
   box-shadow: 0 4px 12px rgba(235, 126, 9, 0.25);
   transform: translateY(-1px);
 }
+.btn-cta-lg {
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 10px;
+}
 
 /* Countdown panel */
 .countdown-flat {
@@ -61,11 +67,11 @@ menu_icon: house-door
   margin: 24px 0;
 }
 .countdown-title {
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   color: #1d2a56;
   margin-top: 0;
-  margin-bottom: 12px;
-  font-weight: 600;
+  margin-bottom: 14px;
+  font-weight: 700;
 }
 .countdown-wrapper {
   display: flex;
@@ -83,7 +89,7 @@ menu_icon: house-door
   font-size: 2.2rem;
   font-weight: 700;
   color: #ff8200;
-  font-variant-numeric: tabular-nums; /* Prevents text shifting */
+  font-variant-numeric: tabular-nums;
   line-height: 1;
 }
 .time-box small {
@@ -100,8 +106,14 @@ menu_icon: house-door
   line-height: 1;
   padding-top: 4px;
 }
-
+.countdown-deadline {
+  font-size: 0.92rem;
+  color: #344054;
+  margin: 14px 0 20px 0;
+}
 </style>
+
+
 
 <div style="text-align:center; margin-top:10px;">
   <!-- <h1 style="font-size:1.7rem; color:#1f2d4f; margin-bottom:8px;">Machine Learning for Microscopy Hackathon 3</h1> -->
@@ -112,7 +124,7 @@ menu_icon: house-door
 </div>
 
 <!-- Countdown panel -->
-<div class="countdown-flat">
+<!-- <div class="countdown-flat">
   <h3 class="countdown-title" id="countdown-heading">Hacking starts in:</h3>
   
   <div id="countdown-container" class="countdown-wrapper">
@@ -124,6 +136,25 @@ menu_icon: house-door
     <span class="colon">:</span>
     <div class="time-box"><span id="cd-secs">00</span><small>SECONDS</small></div>
   </div>
+</div> -->
+<div class="section-card countdown-flat">
+  <h3 class="countdown-title" id="countdown-heading">Submissions due in:</h3>
+
+  <div id="countdown-container" class="countdown-wrapper">
+    <div class="time-box"><span id="cd-days">00</span><small>DAYS</small></div>
+    <span class="colon">:</span>
+    <div class="time-box"><span id="cd-hours">00</span><small>HOURS</small></div>
+    <span class="colon">:</span>
+    <div class="time-box"><span id="cd-mins">00</span><small>MINUTES</small></div>
+    <span class="colon">:</span>
+    <div class="time-box"><span id="cd-secs">00</span><small>SECONDS</small></div>
+  </div>
+
+  <p class="countdown-deadline">
+    <strong>Deadline:</strong> December 17, 2026, at 11:59 PM EST
+  </p>
+
+  <a href="{{ '/submissions/' | relative_url }}" class="btn-cta btn-cta-lg">Submit Your Project →</a>
 </div>
 
 <div class="section-card">
@@ -287,7 +318,7 @@ menu_icon: house-door
       <tr>
         <td>Team Formation</td>
         <td>Now - Dec 15</td>
-        <td><a href="https://join.slack.com/t/mic-hackathon/shared_invite/zt-4jwkw8moj-_UYRwIcsIZgUjmk6KyM0dQ">Join Slack</a>, and find collaborators.</td>
+        <td><a href="https://app.slack.com/t/mic-hackathon/join/9697V6nHVBR">Join Slack</a>, and find collaborators.</td>
       </tr>
       <tr>
         <td>Challenges release</td>
@@ -337,7 +368,7 @@ menu_icon: house-door
   </p>
   <!-- <p style="margin-top:5px;"><i>Access links coming soon!</i></p> -->
   <ul>
-    <li><a href="https://join.slack.com/t/mic-hackathon/shared_invite/zt-4jwkw8moj-_UYRwIcsIZgUjmk6KyM0dQ">Join the Slack workspace</a></li>
+    <li><a href="https://app.slack.com/t/mic-hackathon/join/9697V6nHVBR">Join the Slack workspace</a></li>
     <li>Explore the challenges on the <a href="https://miro.com/app/board/uXjVH5mMH78=/">Miro Board</a></li>
   </ul>
 </div>
@@ -358,8 +389,8 @@ menu_icon: house-door
   <em>Join us to connect AI and microscopy — through collaboration, creativity, and open science.</em>
 </div>
 
-
-<script>
+<!-- Hacking starts -->
+<!-- <script>
 // 1. SET YOUR DEADLINE HERE (Format: "Month DD, YYYY HH:MM:SS TZ")
 // Include the timezone (like EST or GMT) so it's accurate globally!
 const targetDate = new Date("December 15, 2026 09:00:00 EST").getTime();
@@ -388,4 +419,34 @@ const countdownInterval = setInterval(function() {
   document.getElementById("cd-mins").textContent = String(minutes).padStart(2, '0');
   document.getElementById("cd-secs").textContent = String(seconds).padStart(2, '0');
 }, 1000);
+</script> -->
+
+<!-- Submission due -->
+<script>
+const targetDate = new Date("2026-12-17T23:59:00-05:00").getTime();
+
+function updateCountdown() {
+  const now = new Date().getTime();
+  const distance = targetDate - now;
+
+  if (distance < 0) {
+    clearInterval(countdownInterval);
+    document.getElementById("countdown-container").innerHTML =
+      "<div style='font-size:1.4rem; color:#ff8200; font-weight:900;'>Submissions Are Now Closed</div>";
+    return;
+  }
+
+  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+  const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+  document.getElementById("cd-days").textContent = String(days).padStart(2, '0');
+  document.getElementById("cd-hours").textContent = String(hours).padStart(2, '0');
+  document.getElementById("cd-mins").textContent = String(minutes).padStart(2, '0');
+  document.getElementById("cd-secs").textContent = String(seconds).padStart(2, '0');
+}
+
+updateCountdown();
+const countdownInterval = setInterval(updateCountdown, 1000);
 </script>
