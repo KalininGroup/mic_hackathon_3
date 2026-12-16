@@ -23,8 +23,8 @@ theme: minima
 # and registration_status flags below
 header_pages:
   # - registration.md
-  # - api-credits.md
-  - submission.md
+  - api-credits.md
+  # - submission.md
   - sponsors.md
   - awards.md
   - sites.md

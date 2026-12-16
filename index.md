@@ -113,8 +113,6 @@ menu_icon: house-door
 }
 </style>
 
-
-
 <div style="text-align:center; margin-top:10px;">
   <!-- <h1 style="font-size:1.7rem; color:#1f2d4f; margin-bottom:8px;">Machine Learning for Microscopy Hackathon 3</h1> -->
   <p style="font-size:1.05rem; color:#475467; margin-bottom:0;">
@@ -122,6 +120,7 @@ menu_icon: house-door
   </p>
   <p style="margin-top:6px;"><a href="https://kaliningroup.github.io/mic-hackathon/">See the 2024 edition</a> · <a href="https://kaliningroup.github.io/mic_hackathon_2/">See the 2025 edition</a></p>
 </div>
+
 
 <!-- Countdown panel -->
 <!-- <div class="countdown-flat">
